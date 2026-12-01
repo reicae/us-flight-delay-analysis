@@ -1,0 +1,7 @@
+version: '3.8'
+
+services:
+  flight-pipeline:
+    build: .
+    volumes:
+      - .:/app
