@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import altair as alt
@@ -12,7 +11,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATA = Path(__file__).resolve().parent / "data" / "final_flights"
+DATA = DATA = "/app/clean_flights.parquet"
 
 MONTHS = [
     "Jan", "Feb", "Mar", "Apr",
