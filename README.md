@@ -6,10 +6,26 @@ Which airlines and airports have the worst flight delays and cancellation rates 
 
 ## Tech
 - Apache Spark
-- Spark MLlib
+- Docker
 - Parquet
-- DuckDB
+- Matplotlib
 - Streamlit
+
+## Architecture
+1. **Ingestion:** Raw CSV loaded into PySpark
+2. **Processing:** Data cleaning, aggregation, and advanced analytics (percentiles, correlations)
+3. **Storage:** Output written to Parquet files
+4. **Serving:** Streamlit dashboard with interactive filters
+5. **Containerization:** Docker + Docker Compose
+
+## How to run:
+
+### 1. Download Dataset
+Download https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023 'flights.csv' from Kaggle 
+
+### 2. Run the pipeline (via Docker)
+'''bash
+docker-compose up --build
 
 ## Setup
 '''bash
